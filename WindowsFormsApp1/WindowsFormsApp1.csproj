@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\EntityFramework.6.5.1\build\EntityFramework.props" Condition="Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{2A2C429C-1003-48DF-B150-B88960C92041}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>WindowsFormsApp1</RootNamespace>
+    <AssemblyName>Библиотека</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>w.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.5.1\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.5.1\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Office.Interop.Word, Version=15.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.Office.Interop.Word.15.0.4797.1004\lib\net20\Microsoft.Office.Interop.Word.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.Annotations, Version=4.2.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.ComponentModel.Annotations.5.0.0\lib\net461\System.ComponentModel.Annotations.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="adinDobav.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="adinDobav.Designer.cs">
+      <DependentUpon>adinDobav.cs</DependentUpon>
+    </Compile>
+    <Compile Include="adminVspm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="adminVspm.Designer.cs">
+      <DependentUpon>adminVspm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AutorDobav.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AutorDobav.Designer.cs">
+      <DependentUpon>AutorDobav.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AutorSprav.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AutorSprav.Designer.cs">
+      <DependentUpon>AutorSprav.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BibliotekaDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BibliotekaDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="BibliotekaDataSet1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BibliotekaDataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="BookDobav.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BookDobav.Designer.cs">
+      <DependentUpon>BookDobav.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Deletef.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Deletef.Designer.cs">
+      <DependentUpon>Deletef.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GenreDobav.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GenreDobav.Designer.cs">
+      <DependentUpon>GenreDobav.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GenreSprav.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GenreSprav.Designer.cs">
+      <DependentUpon>GenreSprav.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IzdDobav.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IzdDobav.Designer.cs">
+      <DependentUpon>IzdDobav.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IzdSprav.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IzdSprav.Designer.cs">
+      <DependentUpon>IzdSprav.cs</DependentUpon>
+    </Compile>
+    <Compile Include="log.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="log.Designer.cs">
+      <DependentUpon>log.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ModelEF\admin.cs" />
+    <Compile Include="ModelEF\autor.cs" />
+    <Compile Include="ModelEF\BibliotekaDB.cs" />
+    <Compile Include="ModelEF\book.cs" />
+    <Compile Include="ModelEF\ex.cs" />
+    <Compile Include="ModelEF\genre.cs" />
+    <Compile Include="ModelEF\izd.cs" />
+    <Compile Include="ModelEF\sysdiagrams.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="adinDobav.resx">
+      <DependentUpon>adinDobav.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="adminVspm.resx">
+      <DependentUpon>adminVspm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AutorDobav.resx">
+      <DependentUpon>AutorDobav.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AutorSprav.resx">
+      <DependentUpon>AutorSprav.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BookDobav.resx">
+      <DependentUpon>BookDobav.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Deletef.resx">
+      <DependentUpon>Deletef.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GenreDobav.resx">
+      <DependentUpon>GenreDobav.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GenreSprav.resx">
+      <DependentUpon>GenreSprav.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IzdDobav.resx">
+      <DependentUpon>IzdDobav.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IzdSprav.resx">
+      <DependentUpon>IzdSprav.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="log.resx">
+      <DependentUpon>log.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <None Include="BibliotekaDataSet.xsc">
+      <DependentUpon>BibliotekaDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="BibliotekaDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>BibliotekaDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="BibliotekaDataSet.xss">
+      <DependentUpon>BibliotekaDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="BibliotekaDataSet1.xsc">
+      <DependentUpon>BibliotekaDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="BibliotekaDataSet1.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>BibliotekaDataSet1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="BibliotekaDataSet1.xss">
+      <DependentUpon>BibliotekaDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="pictures\w.ico" />
+    <Content Include="w.ico" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Import Project="..\packages\Microsoft.NETFramework.ReferenceAssemblies.net472.1.0.3\build\Microsoft.NETFramework.ReferenceAssemblies.net472.targets" Condition="Exists('..\packages\Microsoft.NETFramework.ReferenceAssemblies.net472.1.0.3\build\Microsoft.NETFramework.ReferenceAssemblies.net472.targets')" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>Данный проект ссылается на пакеты NuGet, отсутствующие на этом компьютере. Используйте восстановление пакетов NuGet, чтобы скачать их.  Дополнительную информацию см. по адресу: http://go.microsoft.com/fwlink/?LinkID=322105. Отсутствует следующий файл: {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Microsoft.NETFramework.ReferenceAssemblies.net472.1.0.3\build\Microsoft.NETFramework.ReferenceAssemblies.net472.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.NETFramework.ReferenceAssemblies.net472.1.0.3\build\Microsoft.NETFramework.ReferenceAssemblies.net472.targets'))" />
+    <Error Condition="!Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.5.1\build\EntityFramework.props'))" />
+    <Error Condition="!Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.5.1\build\EntityFramework.targets'))" />
+  </Target>
+  <Import Project="..\packages\EntityFramework.6.5.1\build\EntityFramework.targets" Condition="Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.targets')" />
+</Project>

@@ -1,0 +1,302 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2A2C429C-1003-48DF-B150-B88960C92041}|WindowsFormsApp1\\WindowsFormsApp1.csproj|c:\\users\\mistery\\source\\repos\\windowsformsapp1\\windowsformsapp1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A2C429C-1003-48DF-B150-B88960C92041}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A2C429C-1003-48DF-B150-B88960C92041}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\windowsformsapp1\\bookdobav.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2A2C429C-1003-48DF-B150-B88960C92041}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\bookdobav.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A2C429C-1003-48DF-B150-B88960C92041}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\windowsformsapp1\\bookdobav.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A2C429C-1003-48DF-B150-B88960C92041}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\bookdobav.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A2C429C-1003-48DF-B150-B88960C92041}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\windowsformsapp1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2A2C429C-1003-48DF-B150-B88960C92041}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|WindowsFormsApp1||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A2C429C-1003-48DF-B150-B88960C92041}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\windowsformsapp1\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{2A2C429C-1003-48DF-B150-B88960C92041}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A2C429C-1003-48DF-B150-B88960C92041}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\windowsformsapp1\\adminvspm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A2C429C-1003-48DF-B150-B88960C92041}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\adminvspm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A2C429C-1003-48DF-B150-B88960C92041}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\windowsformsapp1\\adindobav.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A2C429C-1003-48DF-B150-B88960C92041}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\adindobav.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A2C429C-1003-48DF-B150-B88960C92041}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\windowsformsapp1\\log.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A2C429C-1003-48DF-B150-B88960C92041}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\log.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A2C429C-1003-48DF-B150-B88960C92041}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\windowsformsapp1\\autorsprav.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A2C429C-1003-48DF-B150-B88960C92041}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\autorsprav.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A2C429C-1003-48DF-B150-B88960C92041}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\windowsformsapp1\\izdsprav.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A2C429C-1003-48DF-B150-B88960C92041}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\izdsprav.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A2C429C-1003-48DF-B150-B88960C92041}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\windowsformsapp1\\genresprav.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A2C429C-1003-48DF-B150-B88960C92041}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\genresprav.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A2C429C-1003-48DF-B150-B88960C92041}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\windowsformsapp1\\deletef.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A2C429C-1003-48DF-B150-B88960C92041}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\deletef.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A2C429C-1003-48DF-B150-B88960C92041}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\windowsformsapp1\\izddobav.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A2C429C-1003-48DF-B150-B88960C92041}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\izddobav.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A2C429C-1003-48DF-B150-B88960C92041}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\windowsformsapp1\\genredobav.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A2C429C-1003-48DF-B150-B88960C92041}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\genredobav.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A2C429C-1003-48DF-B150-B88960C92041}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\windowsformsapp1\\autordobav.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A2C429C-1003-48DF-B150-B88960C92041}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\autordobav.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A2C429C-1003-48DF-B150-B88960C92041}|WindowsFormsApp1\\WindowsFormsApp1.csproj|C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\windowsformsapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A2C429C-1003-48DF-B150-B88960C92041}|WindowsFormsApp1\\WindowsFormsApp1.csproj|solutionrelative:windowsformsapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\WindowsFormsApp1\\Program.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Program.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\WindowsFormsApp1\\Program.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T12:08:01.457Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\WindowsFormsApp1\\Form1.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Form1.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\WindowsFormsApp1\\Form1.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\Form1.cs",
+              "ViewState": "AgIAABABAAAAAAAAAADwvyIBAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T07:28:30.989Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BookDobav.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\WindowsFormsApp1\\BookDobav.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\BookDobav.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\WindowsFormsApp1\\BookDobav.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\BookDobav.cs",
+              "ViewState": "AgIAAAYBAAAAAAAAAAAAABUBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T07:32:11.871Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AutorDobav.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\WindowsFormsApp1\\AutorDobav.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\AutorDobav.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\WindowsFormsApp1\\AutorDobav.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\AutorDobav.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAYwFcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T11:05:17.739Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GenreDobav.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\WindowsFormsApp1\\GenreDobav.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\GenreDobav.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\WindowsFormsApp1\\GenreDobav.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\GenreDobav.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAcwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T11:35:43.247Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IzdDobav.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\WindowsFormsApp1\\IzdDobav.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\IzdDobav.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\WindowsFormsApp1\\IzdDobav.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\IzdDobav.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAcwAgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T10:55:41.245Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Deletef.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\WindowsFormsApp1\\Deletef.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Deletef.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\WindowsFormsApp1\\Deletef.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\Deletef.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAuwCMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T14:10:20.578Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GenreSprav.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\WindowsFormsApp1\\GenreSprav.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\GenreSprav.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\WindowsFormsApp1\\GenreSprav.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\GenreSprav.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAmwA0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T14:19:00.581Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IzdSprav.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\WindowsFormsApp1\\IzdSprav.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\IzdSprav.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\WindowsFormsApp1\\IzdSprav.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\IzdSprav.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAgwAsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T14:16:41.063Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AutorSprav.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\WindowsFormsApp1\\AutorSprav.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\AutorSprav.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\WindowsFormsApp1\\AutorSprav.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\AutorSprav.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAcwAYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T14:20:22.956Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "log.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\WindowsFormsApp1\\log.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\log.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\WindowsFormsApp1\\log.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\log.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAASwBUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T10:56:20.215Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "adinDobav.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\WindowsFormsApp1\\adinDobav.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\adinDobav.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\WindowsFormsApp1\\adinDobav.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\adinDobav.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAowFAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T12:15:48.831Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "adminVspm.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\WindowsFormsApp1\\adminVspm.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\adminVspm.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\WindowsFormsApp1\\adminVspm.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\adminVspm.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAwAgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T12:15:23.279Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BookDobav.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\WindowsFormsApp1\\BookDobav.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\BookDobav.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\WindowsFormsApp1\\BookDobav.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "WindowsFormsApp1\\BookDobav.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T19:58:18.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\WindowsFormsApp1\\App.config",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\App.config",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\WindowsFormsApp1\\App.config",
+              "RelativeToolTip": "WindowsFormsApp1\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAByAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-04T15:24:15.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\WindowsFormsApp1\\Form1.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Form1.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\WindowsFormsApp1\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "WindowsFormsApp1\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T09:42:51.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WindowsFormsApp1",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\WindowsFormsApp1\\WindowsFormsApp1.csproj",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\WindowsFormsApp1.csproj",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\WindowsFormsApp1\\WindowsFormsApp1\\WindowsFormsApp1.csproj",
+              "RelativeToolTip": "WindowsFormsApp1\\WindowsFormsApp1.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-04T07:57:32.298Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
