@@ -395,6 +395,18 @@ namespace WindowsFormsApp1
                 table.Borders.Enable = 1;
                 table.PreferredWidthType = Word.WdPreferredWidthType.wdPreferredWidthPoints;
                 table.PreferredWidth = wordApp.CentimetersToPoints(12); // ширина 12 см
+                foreach (Word.Row row in table.Rows)
+                {
+                    foreach (Word.Cell c in row.Cells)
+                    {
+                        c.TopPadding = wordApp.CentimetersToPoints(0.3f);
+                        c.BottomPadding = wordApp.CentimetersToPoints(0.3f);
+                        c.LeftPadding = wordApp.CentimetersToPoints(0.5f);
+                        c.RightPadding = wordApp.CentimetersToPoints(0.5f);
+                    }
+                }
+
+
 
                 Word.Range cellRange = table.Cell(1, 1).Range;
                 cellRange.Font.Name = "Times New Roman";
